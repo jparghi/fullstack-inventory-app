@@ -1,0 +1,11 @@
+backend:
+  name: backend
+  image: 123456789012.dkr.ecr.us-east-1.amazonaws.com/my-backend-app:latest
+  port: 8080
+  replicas: 2
+
+frontend:
+  name: frontend
+  image: 123456789012.dkr.ecr.us-east-1.amazonaws.com/my-frontend-app:latest
+  port: 80
+  replicas: 2
