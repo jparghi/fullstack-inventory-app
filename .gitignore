@@ -1,0 +1,28 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Backend (Spring Boot / Maven / Gradle)
+target/
+build/
+out/
+
+# Logs
+*.log
+
+# Environment files
+.env
+*.env
+
+# Frontend (React)
+frontend-react/node_modules/
+frontend-react/build/
+
+# Node/npm/yarn
+node_modules/
+npm-debug.log*
+yarn
